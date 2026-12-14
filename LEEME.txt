@@ -1,0 +1,34 @@
+CANELA ROLLS - SITIO WEB (9 PÁGINAS) - Hito 5
+Diseño y Maquetación Web
+
+CÓMO VER EL SITIO
+1. Descomprime la carpeta completa.
+2. Abre index.html con Chrome, Edge o Firefox (no necesita internet ni servidor).
+
+PÁGINAS (todas enlazadas entre sí)
+ 1. index.html          Inicio
+ 2. menu.html           Menú con filtro por categoría y botón AGREGAR
+ 3. galeria.html        Galería con ventana ampliada (modal de Bootstrap)
+ 4. nosotros.html       Nuestra historia y valores
+ 5. contacto.html       Datos de contacto + formulario con validación
+ 6. preguntas.html      Preguntas frecuentes (acordeón de Bootstrap)
+ 7. carrito.html        Carrito: cambiar cantidades, eliminar, recojo/delivery
+ 8. checkout.html       Datos del cliente y método de pago
+ 9. confirmacion.html   Comprobante con número de pedido
+
+FUNCIONAMIENTO DEL CARRITO
+- Se guarda en el navegador (localStorage), por eso se mantiene entre páginas.
+- Menú / Inicio: AGREGAR suma el rollo y muestra un aviso; el contador del icono del carrito se actualiza.
+- Carrito: botones - / + , eliminar, vaciar, y elegir recojo (gratis) o delivery (Bs 10).
+- Checkout: valida el formulario, genera un número de pedido y vacía el carrito.
+
+ESTRUCTURA
+ css/bootstrap.min.css       Bootstrap 5 (local, sin CDN)
+ css/styles.css              Estilos propios
+ js/bootstrap.bundle.min.js  Bootstrap JS (local, sin CDN)
+ js/main.js                  Lógica del carrito y formularios
+ images/                     Fotografías del diseño original
+
+NOTAS
+- Las tipografías usan alternativas del sistema para funcionar sin conexión.
+- Teléfono, correo y textos de preguntas frecuentes son de ejemplo: editar en contacto.html y preguntas.html.

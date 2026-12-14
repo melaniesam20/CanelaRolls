@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canela Rolls | Finalizar pedido</title>
+<meta name="description" content="Canela Rolls: rollos de canela artesanales en La Paz, Bolivia.">
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark site-nav">
+<div class="container">
+<a class="navbar-brand brand" href="index.html">Canela Rolls <span>♨</span></a>
+<button aria-label="Abrir menú" class="navbar-toggler" data-bs-target="#mainNav" data-bs-toggle="collapse" aria-controls="mainNav" aria-expanded="false" type="button"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="mainNav">
+<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
+<li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+<li class="nav-item"><a class="nav-link" href="menu.html">MENÚ</a></li>
+<li class="nav-item"><a class="nav-link" href="galeria.html">GALERÍA</a></li>
+<li class="nav-item"><a class="nav-link" href="nosotros.html">NOSOTROS</a></li>
+<li class="nav-item"><a class="nav-link" href="contacto.html">CONTACTO</a></li>
+<li class="nav-item"><a class="cart-link" href="carrito.html" aria-label="Ver carrito">🛒<span class="cart-badge" aria-hidden="true">0</span></a></li>
+</ul>
+</div>
+</div>
+</nav>
+<main id="contenido">
+<section class="page-banner container">
+<div><p class="eyebrow">ÚLTIMO PASO</p><h1>FINALIZAR <em>pedido</em></h1><p>Solo necesitamos unos datos para preparar tu pedido.</p></div>
+<img alt="Rollo de chocolate blanco" src="images/design_23.jpg">
+</section>
+<section class="container page-section">
+<div id="checkout-empty" class="empty-state d-none"><span class="big" aria-hidden="true">🛒</span><h2>NO HAY NADA PARA PEDIR</h2><p class="mb-4">Agrega algunos rollos a tu carrito para continuar.</p><a class="btn btn-rust" href="menu.html">VER EL MENÚ</a></div>
+<div id="checkout-wrap" class="row g-4">
+<div class="col-lg-7">
+<form id="checkout-form" class="form-card needs-validation" novalidate>
+<h2>TUS DATOS</h2>
+<p class="mb-3"><span class="form-label">ENTREGA:</span> <strong id="envio-tag">Recojo en tienda</strong> &middot; <a href="carrito.html">cambiar</a></p>
+<div class="row g-3">
+<div class="col-md-6"><label class="form-label" for="k-nombre">NOMBRE COMPLETO</label><input class="form-control" id="k-nombre" name="nombre" type="text" required minlength="3" autocomplete="name"><div class="invalid-feedback">Escribe tu nombre.</div></div>
+<div class="col-md-6"><label class="form-label" for="k-tel">TELÉFONO / WHATSAPP</label><input class="form-control" id="k-tel" name="telefono" type="tel" required pattern="[0-9]{7,8}" inputmode="numeric" autocomplete="tel" placeholder="Ej: 70000000"><div class="invalid-feedback">Ingresa un número de 7 u 8 dígitos.</div></div>
+</div>
+<div id="bloque-direccion" class="row g-3 mt-0 d-none">
+<div class="col-md-8"><label class="form-label" for="k-dir">DIRECCIÓN</label><input class="form-control" id="k-dir" name="direccion" type="text" data-req autocomplete="street-address"><div class="invalid-feedback">Indica dónde entregamos.</div></div>
+<div class="col-md-4"><label class="form-label" for="k-zona">ZONA</label><select class="form-select" id="k-zona" name="zona" data-req><option value="">Elegir</option><option>Centro</option><option>Sopocachi</option><option>Miraflores</option><option>San Pedro</option><option>Zona Sur</option><option>Otra zona</option></select><div class="invalid-feedback">Elige una zona.</div></div>
+</div>
+<fieldset class="mt-4">
+<legend class="form-label">MÉTODO DE PAGO</legend>
+<label class="option-card"><input class="form-check-input me-2" type="radio" name="pago" value="Efectivo" required checked><strong>Efectivo</strong><small>Pagas al recibir o recoger</small></label>
+<label class="option-card"><input class="form-check-input me-2" type="radio" name="pago" value="QR"><strong>QR</strong><small>Te enviamos el código por WhatsApp</small></label>
+</fieldset>
+<div class="mt-3"><label class="form-label" for="k-nota">NOTA (OPCIONAL)</label><textarea class="form-control" id="k-nota" name="nota" rows="3" placeholder="Ej: sin nueces, para las 4 pm…"></textarea></div>
+<button class="btn btn-rust mt-4" type="submit">CONFIRMAR PEDIDO</button>
+<a class="btn btn-outline-rust mt-4 ms-2" href="carrito.html">VOLVER AL CARRITO</a>
+</form>
+</div>
+<div class="col-lg-5"><aside class="summary-card"><h2>TU PEDIDO</h2><div id="checkout-summary"></div></aside></div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="row g-4">
+<div class="col-md-4">
+<a class="brand" href="index.html">Canela Rolls ♨</a>
+<p class="mt-2 mb-0">Rollos de canela artesanales, horneados cada mañana en La Paz, Bolivia.</p>
+</div>
+<div class="col-6 col-md-2">
+<h4>EXPLORA</h4>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="menu.html">Menú</a></li>
+<li><a href="galeria.html">Galería</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+</ul>
+</div>
+<div class="col-6 col-md-3">
+<h4>TU PEDIDO</h4>
+<ul>
+<li><a href="carrito.html">Carrito</a></li>
+<li><a href="checkout.html">Finalizar pedido</a></li>
+<li><a href="preguntas.html">Preguntas frecuentes</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+</div>
+<div class="col-md-3">
+<h4>VISÍTANOS</h4>
+<ul>
+<li>La Paz, Bolivia</li>
+<li>Lun&ndash;Dom 8:00 a 20:00</li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+<span>&copy; 2026 Canela Rolls. Todos los derechos reservados.</span>
+<span>Proyecto académico &middot; Diseño y Maquetación Web</span>
+</div>
+</div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

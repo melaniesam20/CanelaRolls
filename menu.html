@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canela Rolls | Menú</title>
+<meta name="description" content="Canela Rolls: rollos de canela artesanales en La Paz, Bolivia.">
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark site-nav">
+<div class="container">
+<a class="navbar-brand brand" href="index.html">Canela Rolls <span>♨</span></a>
+<button aria-label="Abrir menú" class="navbar-toggler" data-bs-target="#mainNav" data-bs-toggle="collapse" aria-controls="mainNav" aria-expanded="false" type="button"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="mainNav">
+<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
+<li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+<li class="nav-item"><a class="nav-link active" href="menu.html" aria-current="page">MENÚ</a></li>
+<li class="nav-item"><a class="nav-link" href="galeria.html">GALERÍA</a></li>
+<li class="nav-item"><a class="nav-link" href="nosotros.html">NOSOTROS</a></li>
+<li class="nav-item"><a class="nav-link" href="contacto.html">CONTACTO</a></li>
+<li class="nav-item"><a class="cart-link" href="carrito.html" aria-label="Ver carrito">🛒<span class="cart-badge" aria-hidden="true">0</span></a></li>
+</ul>
+</div>
+</div>
+</nav>
+<main id="contenido">
+<section class="page-banner container">
+<div><p class="eyebrow">ALGO RICO TE ESPERA</p><h1>MENÚ <em>Enróllate</em></h1><p>Un antojo para cada momento.</p></div>
+<img alt="Selección de pasteles y rollos" src="images/design_00.jpg">
+</section>
+<section class="container menu-content" id="productos">
+<div class="category-pills d-flex flex-wrap justify-content-center gap-2 mb-5" role="group" aria-label="Filtrar por categoría">
+<button class="pill active" type="button" data-filter="todos" aria-pressed="true">TODOS</button>
+<button class="pill" type="button" data-filter="clasicos" aria-pressed="false">CLÁSICOS</button>
+<button class="pill" type="button" data-filter="especiales" aria-pressed="false">ESPECIALES</button>
+<button class="pill" type="button" data-filter="limitada" aria-pressed="false">EDICIÓN LIMITADA</button>
+<button class="pill" type="button" data-filter="combos" aria-pressed="false">COMBOS</button>
+</div>
+<div class="row g-4 product-grid">
+<div class="col-6 col-lg-3" data-cat="clasicos"><article class="product-card"><img alt="Rollo Clásico" src="images/design_07.jpg" loading="lazy"><div class="product-info"><h3>CLÁSICO</h3><p>Canela y glaseado de vainilla</p><div class="product-bottom"><strong>BS 20</strong><button class="btn btn-small" type="button" data-add data-id="clasico" data-nombre="CLÁSICO" data-precio="20" data-img="images/design_07.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="clasicos"><article class="product-card"><img alt="Rollo Frutos rojos" src="images/design_08.jpg" loading="lazy"><div class="product-info"><h3>FRUTOS ROJOS</h3><p>Frutos rojos y vainilla</p><div class="product-bottom"><strong>BS 20</strong><button class="btn btn-small" type="button" data-add data-id="frutos-rojos" data-nombre="FRUTOS ROJOS" data-precio="20" data-img="images/design_08.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="clasicos"><article class="product-card"><img alt="Rollo Red velvet" src="images/design_09.jpg" loading="lazy"><div class="product-info"><h3>RED VELVET</h3><p>Suave, intenso y cremoso</p><div class="product-bottom"><strong>BS 20</strong><button class="btn btn-small" type="button" data-add data-id="red-velvet" data-nombre="RED VELVET" data-precio="20" data-img="images/design_09.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="clasicos"><article class="product-card"><img alt="Rollo Cacao negro" src="images/design_10.jpg" loading="lazy"><div class="product-info"><h3>CACAO NEGRO</h3><p>Chocolate intenso</p><div class="product-bottom"><strong>BS 22</strong><button class="btn btn-small" type="button" data-add data-id="cacao-negro" data-nombre="CACAO NEGRO" data-precio="22" data-img="images/design_10.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="especiales"><article class="product-card"><img alt="Rollo Pistacho" src="images/design_06.jpg" loading="lazy"><div class="product-info"><h3>PISTACHO</h3><p>Crema suave y pistacho</p><div class="product-bottom"><strong>BS 25</strong><button class="btn btn-small" type="button" data-add data-id="pistacho" data-nombre="PISTACHO" data-precio="25" data-img="images/design_06.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="especiales"><article class="product-card"><img alt="Rollo Oreo" src="images/design_04.jpg" loading="lazy"><div class="product-info"><h3>OREO</h3><p>Galleta y glaseado</p><div class="product-bottom"><strong>BS 23</strong><button class="btn btn-small" type="button" data-add data-id="oreo" data-nombre="OREO" data-precio="23" data-img="images/design_04.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="especiales"><article class="product-card"><img alt="Rollo Biscoff" src="images/design_19.jpg" loading="lazy"><div class="product-info"><h3>BISCOFF</h3><p>Galleta caramelizada y crema</p><div class="product-bottom"><strong>BS 23</strong><button class="btn btn-small" type="button" data-add data-id="biscoff" data-nombre="BISCOFF" data-precio="23" data-img="images/design_19.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="especiales"><article class="product-card"><img alt="Rollo Avellana" src="images/design_20.jpg" loading="lazy"><div class="product-info"><h3>AVELLANA</h3><p>Crema de avellana y chocolate</p><div class="product-bottom"><strong>BS 24</strong><button class="btn btn-small" type="button" data-add data-id="avellana" data-nombre="AVELLANA" data-precio="24" data-img="images/design_20.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="especiales"><article class="product-card"><img alt="Rollo Arándano" src="images/design_24.jpg" loading="lazy"><div class="product-info"><h3>ARÁNDANO</h3><p>Arándanos y glaseado suave</p><div class="product-bottom"><strong>BS 22</strong><button class="btn btn-small" type="button" data-add data-id="arandano" data-nombre="ARÁNDANO" data-precio="22" data-img="images/design_24.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="especiales"><article class="product-card"><img alt="Rollo Caramelo y nuez" src="images/design_26.jpg" loading="lazy"><div class="product-info"><h3>CARAMELO Y NUEZ</h3><p>Caramelo tibio y nueces</p><div class="product-bottom"><strong>BS 24</strong><button class="btn btn-small" type="button" data-add data-id="caramelo-nuez" data-nombre="CARAMELO Y NUEZ" data-precio="24" data-img="images/design_26.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="limitada"><article class="product-card"><img alt="Rollo Fresa cremosa" src="images/design_21.jpg" loading="lazy"><div class="product-info"><h3>FRESA CREMOSA</h3><p>Fresas frescas y crema</p><div class="product-bottom"><strong>BS 22</strong><button class="btn btn-small" type="button" data-add data-id="fresa" data-nombre="FRESA CREMOSA" data-precio="22" data-img="images/design_21.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="limitada"><article class="product-card"><img alt="Rollo Café y caramelo" src="images/design_22.jpg" loading="lazy"><div class="product-info"><h3>CAFÉ Y CARAMELO</h3><p>Granos de café y caramelo</p><div class="product-bottom"><strong>BS 24</strong><button class="btn btn-small" type="button" data-add data-id="cafe" data-nombre="CAFÉ Y CARAMELO" data-precio="24" data-img="images/design_22.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="limitada"><article class="product-card"><img alt="Rollo Chocolate blanco" src="images/design_23.jpg" loading="lazy"><div class="product-info"><h3>CHOCOLATE BLANCO</h3><p>Lluvia de chocolate blanco</p><div class="product-bottom"><strong>BS 24</strong><button class="btn btn-small" type="button" data-add data-id="choco-blanco" data-nombre="CHOCOLATE BLANCO" data-precio="24" data-img="images/design_23.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="limitada"><article class="product-card"><img alt="Rollo Coco crocante" src="images/design_25.jpg" loading="lazy"><div class="product-info"><h3>COCO CROCANTE</h3><p>Coco tostado y glaseado</p><div class="product-bottom"><strong>BS 24</strong><button class="btn btn-small" type="button" data-add data-id="coco" data-nombre="COCO CROCANTE" data-precio="24" data-img="images/design_25.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="combos"><article class="product-card"><img alt="Rollo Combo dulce" src="images/design_05.jpg" loading="lazy"><div class="product-info"><h3>COMBO DULCE</h3><p>Dos rollos a elección</p><div class="product-bottom"><strong>BS 38</strong><button class="btn btn-small" type="button" data-add data-id="combo-dulce" data-nombre="COMBO DULCE" data-precio="38" data-img="images/design_05.jpg">AGREGAR</button></div></div></article></div>
+<div class="col-6 col-lg-3" data-cat="combos"><article class="product-card"><img alt="Rollo Caja x 6" src="images/design_12.jpg" loading="lazy"><div class="product-info"><h3>CAJA x 6</h3><p>Seis sabores para compartir</p><div class="product-bottom"><strong>BS 110</strong><button class="btn btn-small" type="button" data-add data-id="caja-6" data-nombre="CAJA x 6" data-precio="110" data-img="images/design_12.jpg">AGREGAR</button></div></div></article></div>
+</div>
+<p class="menu-empty" id="menu-empty">No hay productos en esta categoría por ahora.</p>
+<div class="text-center mt-5">
+<p class="mb-3">¿Ya elegiste? Revisa tu pedido antes de finalizar.</p>
+<a class="btn btn-rust" href="carrito.html">IR AL CARRITO 🛒</a>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="row g-4">
+<div class="col-md-4">
+<a class="brand" href="index.html">Canela Rolls ♨</a>
+<p class="mt-2 mb-0">Rollos de canela artesanales, horneados cada mañana en La Paz, Bolivia.</p>
+</div>
+<div class="col-6 col-md-2">
+<h4>EXPLORA</h4>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="menu.html">Menú</a></li>
+<li><a href="galeria.html">Galería</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+</ul>
+</div>
+<div class="col-6 col-md-3">
+<h4>TU PEDIDO</h4>
+<ul>
+<li><a href="carrito.html">Carrito</a></li>
+<li><a href="checkout.html">Finalizar pedido</a></li>
+<li><a href="preguntas.html">Preguntas frecuentes</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+</div>
+<div class="col-md-3">
+<h4>VISÍTANOS</h4>
+<ul>
+<li>La Paz, Bolivia</li>
+<li>Lun&ndash;Dom 8:00 a 20:00</li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+<span>&copy; 2026 Canela Rolls. Todos los derechos reservados.</span>
+<span>Proyecto académico &middot; Diseño y Maquetación Web</span>
+</div>
+</div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
